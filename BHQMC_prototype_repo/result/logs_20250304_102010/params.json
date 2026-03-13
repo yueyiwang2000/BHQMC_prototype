@@ -1,0 +1,19 @@
+{
+    "U": 8,
+    "mu": 4.0,
+    "beta": 25.0,
+    "Norder": 6,
+    "Maxit": 1000000.0,
+    "log_print": 100000.0,
+    "Nbath": 2,
+    "cmpPhysG": true,
+    "cmp_hist": false,
+    "t_measure": 5,
+    "svd_lmax": 20,
+    "Delta": "bold_Example/Deltat.inp",
+    "g00": "bold_Example/PPG.0",
+    "prefixout": "result",
+    "prob_topo": 0.1,
+    "prob_tg": 0.1,
+    "taunum_U": 10000
+}
